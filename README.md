@@ -31,14 +31,14 @@ headers and identical body hashes.
 Not on PyPI yet — install straight from this GitHub repo. Requires Python 3.14+.
 
 ```bash
-pip install "py-async-contract @ git+https://github.com/DareAISearch/py-async-contract.git@v0.1.1"
+pip install "py-async-contract @ git+https://github.com/DareAISearch/py-async-contract.git@v0.1.2"
 ```
 
 or in `pyproject.toml`:
 
 ```toml
 dependencies = [
-    "py-async-contract @ git+https://github.com/DareAISearch/py-async-contract.git@v0.1.1",
+    "py-async-contract @ git+https://github.com/DareAISearch/py-async-contract.git@v0.1.2",
 ]
 ```
 
